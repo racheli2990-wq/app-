@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8c9a1"/><stop offset="1" stop-color="#805b4f"/></linearGradient>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff2d8"/><stop offset="1" stop-color="#d9b489"/></linearGradient>
+ <linearGradient id="suit" x2="0" y2="1"><stop stop-color="#36404d"/><stop offset="1" stop-color="#141c28"/></linearGradient>
+</defs>
+<rect width="640" height="420" fill="url(#bg)"/>
+<rect x="35" y="30" width="570" height="330" rx="25" fill="url(#wall)"/>
+<path d="M35 180Q320 70 605 180" fill="none" stroke="#fff9e9" stroke-width="16"/>
+<g fill="#b77a66" opacity=".9"><circle cx="80" cy="83" r="9"/><circle cx="100" cy="73" r="8"/><circle cx="550" cy="80" r="9"/><circle cx="570" cy="91" r="8"/></g>
+<path d="M0 350Q150 328 300 350T640 348V420H0Z" fill="#5c483f"/>
+<!-- figure helper-like repeated people, all modest -->
+<g>
+ <!-- left woman -->
+ <circle cx="112" cy="166" r="25" fill="#bb8060"/><path d="M87 160Q88 129 114 133Q139 139 136 171L129 150Q110 144 92 159Z" fill="#4c342d"/>
+ <path d="M84 194Q112 181 139 194L160 319H63Z" fill="#6b7c79"/><path d="M88 200L75 270M134 201L151 271" stroke="#6b7c79" stroke-width="13" stroke-linecap="round"/><path d="M84 190Q112 180 140 190" stroke="#e6d7c2" stroke-width="8"/>
+ <!-- left man -->
+ <circle cx="202" cy="165" r="24" fill="#b77858"/><path d="M178 160Q179 132 203 135Q227 138 227 160Z" fill="#25252a"/><path d="M174 190Q202 180 230 190L245 320H158Z" fill="url(#suit)"/><path d="M202 190L211 211L202 290L193 211Z" fill="#f4eee2"/><path d="M181 194L169 260M224 195L238 260" stroke="#303947" stroke-width="13" stroke-linecap="round"/>
+ <!-- bride in center -->
+ <circle cx="320" cy="148" r="25" fill="#c38b6d"/><path d="M293 142Q295 113 321 115Q344 118 347 146L340 131Q319 123 298 140Z" fill="#4b352d"/><path d="M294 173Q320 166 347 174L382 331H257Z" fill="#f7f0e4" stroke="#fff" stroke-width="3"/><path d="M296 184L281 255M345 184L360 255" stroke="#e6d8c3" stroke-width="14" stroke-linecap="round"/><path d="M296 174Q320 167 346 174" stroke="#fff" stroke-width="8"/>
+ <!-- groom -->
+ <circle cx="393" cy="158" r="24" fill="#bb805e"/><path d="M368 150Q370 125 394 127Q416 130 418 153Z" fill="#171a20"/><path d="M365 184Q393 175 421 184L438 321H349Z" fill="url(#suit)"/><path d="M393 184L402 203L393 288L384 203Z" fill="#f5efe2"/><path d="M370 191L357 258M417 190L431 258" stroke="#303947" stroke-width="14" stroke-linecap="round"/>
+ <!-- right woman -->
+ <circle cx="497" cy="166" r="25" fill="#c58b6b"/><path d="M473 161Q474 133 499 134Q522 138 521 166L514 147Q494 141 478 158Z" fill="#49332c"/><path d="M469 194Q497 181 525 194L548 319H446Z" fill="#8c6665"/><path d="M474 201L460 270M520 201L536 270" stroke="#8c6665" stroke-width="14" stroke-linecap="round"/><path d="M472 190Q497 180 525 190" stroke="#eadbc9" stroke-width="8"/>
+</g>
+<g fill="#f4dfb7"><circle cx="60" cy="330" r="13"/><circle cx="580" cy="330" r="13"/><circle cx="320" cy="360" r="10"/></g>
+</svg>
