@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#243d56"/><stop offset="1" stop-color="#dcae83"/></linearGradient>
+ <linearGradient id="cloth" x2="0" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#d8c7a7"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f9df9a"/><stop offset="1" stop-color="#a86f38"/></linearGradient>
+ <linearGradient id="dress" x2="0" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#c9bba8"/></linearGradient>
+</defs>
+<rect width="640" height="420" fill="url(#bg)"/>
+<circle cx="510" cy="92" r="54" fill="#f9dfa5" opacity=".55"/>
+<path d="M0 250Q150 130 310 230T640 210V420H0Z" fill="#1e3a43" opacity=".55"/>
+<path d="M90 90Q320 20 550 90L550 118Q320 60 90 118Z" fill="url(#cloth)"/>
+<path d="M103 90V350M537 90V350" stroke="#f6e7c9" stroke-width="12"/>
+<path d="M100 90Q320 25 540 90" fill="none" stroke="#fff9e8" stroke-width="18" stroke-linecap="round"/>
+<g fill="#f4e7cf"><circle cx="110" cy="90" r="15"/><circle cx="140" cy="78" r="12"/><circle cx="176" cy="67" r="10"/><circle cx="500" cy="70" r="12"/><circle cx="530" cy="86" r="15/></g>
+<g fill="#e8b7a6"><circle cx="125" cy="82" r="7"/><circle cx="160" cy="73" r="6"/><circle cx="516" cy="78" r="7"/></g>
+<path d="M0 350Q150 310 320 350T640 340V420H0Z" fill="#263e48"/>
+<path d="M0 373Q150 343 310 373T640 368" fill="none" stroke="#d3a96d" stroke-width="3" opacity=".65"/>
+<!-- groom -->
+<ellipse cx="274" cy="159" rx="24" ry="27" fill="#b87855"/>
+<path d="M247 148Q249 119 275 117Q300 122 300 149L294 140Q274 132 251 145Z" fill="#24252a"/>
+<path d="M250 125Q276 100 300 125L300 133H250Z" fill="#171a20"/>
+<path d="M250 188Q275 174 297 188L315 300H235Z" fill="#20242c"/>
+<path d="M274 187L281 204L274 273L266 204Z" fill="#f3eee1"/>
+<path d="M235 208L214 283M298 205L318 280" stroke="#20242c" stroke-width="18" stroke-linecap="round"/>
+<path d="M245 300L238 364M291 300L300 364" stroke="#171b22" stroke-width="19" stroke-linecap="round"/>
+<path d="M230 365H250M290 365H312" stroke="#171b22" stroke-width="10" stroke-linecap="round"/>
+<!-- bride modest gown -->
+<ellipse cx="365" cy="158" rx="23" ry="26" fill="#c78e6a"/>
+<path d="M342 153Q344 125 366 124Q387 127 390 151L383 138Q365 132 346 145Z" fill="#49372f"/>
+<path d="M343 132Q363 91 391 128L398 185Q374 206 341 181Z" fill="#f4ead9" opacity=".95"/>
+<path d="M342 188Q365 176 388 188L425 347Q370 377 309 347Z" fill="url(#dress)" stroke="#f4ead9" stroke-width="3"/>
+<path d="M343 199L326 276M386 199L401 272" stroke="#d8c8b2" stroke-width="15" stroke-linecap="round"/>
+<path d="M339 192Q365 181 389 192" fill="none" stroke="#fffdf6" stroke-width="9"/>
+<path d="M339 143Q326 179 329 218Q322 258 310 307" fill="none" stroke="#fffaf0" stroke-width="5" opacity=".85"/>
+<path d="M352 185L365 198L379 185" fill="none" stroke="#bd9b68" stroke-width="2"/>
+<g fill="#fff5d9"><circle cx="110" cy="350" r="14"/><circle cx="130" cy="355" r="9"/><circle cx="526" cy="348" r="13/><circle cx="550" cy="355" r="8/></g>
+<g fill="#d49a74"><circle cx="120" cy="348" r="5"/><circle cx="535" cy="350" r="5"/></g>
+</svg>
